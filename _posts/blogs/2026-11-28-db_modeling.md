@@ -312,4 +312,4 @@ SQLAlchemy demonstrates abstraction by allowing programmers to interact with dat
 
 These concepts are relevant to AP CSP, but simply implementing a database does not automatically satisfy the Create Performance Task requirements. Students must still demonstrate the required programming concepts, including an appropriate list-based data abstraction and a student-developed algorithm.
 
-For additional reference, see the [College Board AP Computer Science Principles Course Overview](https://apcentral.collegeboard.org/courses/ap-computer-science-principles).
+For additional reference, see the [AP CSP Course and Exam Description](https://apcentral.collegeboard.org/media/pdf/ap-computer-science-principles-course-and-exam-description.pdf).
