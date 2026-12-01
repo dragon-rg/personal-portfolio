@@ -1,3 +1,12 @@
+---
+layout: post
+title: "Database Modeling & SQLAlchemy"
+description: An article on Database modeling and SQLAlchemy, including how to create models, perform CRUD operations, and connect models to Flask APIs.
+type: tangibles
+comments: true
+permalink: /sqlalchemy
+---
+
 # Database Modeling & SQLAlchemy
 
 ## Introduction
